@@ -22,38 +22,33 @@ recipients = ["DAWN Journal Club <dawn_journalclub@nbi.ku.dk>"]   # <-- change t
 # Time phrasing logic
 # ------------------------------------------------------------
 
+JC_WEEKDAY = 1              # tirsdag (mandag = 0)
+JC_TIME = dt.time(14, 0)
+WEEKDAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday",
+                 "Friday", "Saturday", "Sunday"]
+
 def get_time_phrase():
     now = dt.datetime.now()
-    today = now.date()
 
-    # Next Tuesday 14:00 (this week's if today <= Tuesday, otherwise next week)
-    weekday_target = 1  # Tuesday (Monday=0)
-    days_ahead = weekday_target - today.weekday()
-    if days_ahead < 0:
-        days_ahead += 7
+    # Næste JC: denne uges tirsdag, medmindre den allerede er overstået
+    days_ahead = (JC_WEEKDAY - now.weekday()) % 7
+    jc_datetime = dt.datetime.combine(now.date() + dt.timedelta(days=days_ahead), JC_TIME)
+    if jc_datetime <= now:
+        jc_datetime += dt.timedelta(days=7)
 
-    jc_date = today + dt.timedelta(days=days_ahead)
-    jc_datetime = dt.datetime.combine(jc_date, dt.time(14, 0))
+    days_ahead = (jc_datetime.date() - now.date()).days
+    time_str = JC_TIME.strftime("%H:%M")
 
-    delta = jc_datetime - now
-
-    if today.weekday() < 0 or today.weekday() > 1:
-        return "tomorrow at 14:00"
-
-    if today.weekday() == 0:  # Monday
-        return "Tuesday at 14:00"
-
-    if today.weekday() == 1:  # Tuesday
-        total_minutes = int(delta.total_seconds() // 60)
-
+    if days_ahead == 0:     # samme dag
+        total_minutes = int((jc_datetime - now).total_seconds() // 60)
         if now.hour < 12:
-            hours = total_minutes // 60
-            minutes = total_minutes % 60
-            return f"in {hours:02d}:{minutes:02d} hours"
-        else:
-            return f"in {total_minutes} minutes"
+            return f"in {total_minutes // 60:d}:{total_minutes % 60:02d} hours"
+        return f"in {total_minutes} minutes"
 
-    return "tomorrow at 14:00"
+    if days_ahead == 1:
+        return f"tomorrow at {time_str}"
+
+    return f"on {WEEKDAY_NAMES[JC_WEEKDAY]} at {time_str}"
 
 
 # ------------------------------------------------------------
