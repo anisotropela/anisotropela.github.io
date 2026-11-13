@@ -18,7 +18,7 @@ def next_weekday(weekday, d=datetime.date.today()):
     return d + timedelta(days_ahead)
 #------------------------------------------------------------------------------
 
-def list_days(day0=datetime.date.today(),ndays=10,n_per_day=1):
+def list_days(day0=datetime.date.today(),ndays=10,n_per_day=1,printit=True):
     """
     List every 7th day, starting with `day0`.
     Each date is listed `n_per_day` times
@@ -38,12 +38,16 @@ def list_days(day0=datetime.date.today(),ndays=10,n_per_day=1):
     for n in range(n_per_day):
         dates.append(date.strftime('%Y/%m/%d')) # '%d %b' => 25 Oct; '%Y/%m/%d' => 2023/10/25
 
-    for nday in range(ndays):
+    for day in range(ndays):
         date = date + dt
         for n in range(n_per_day):
             dates.append(date.strftime('%Y/%m/%d'))
 
-    return dates
+    if not printit:
+        return dates
+    else:
+        for dato in dates:
+            print(dato)
 #------------------------------------------------------------------------------
 
 def n_participants():
