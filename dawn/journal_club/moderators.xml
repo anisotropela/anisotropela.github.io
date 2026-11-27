@@ -1,20 +1,21 @@
 <root> <!-- Keyword `Moderator` must not contain spaces, until I fix the Python script -->
-    <jcentry Date="2026/11/19" Moderator="Ivan"        Email="ivan.nikolic@nbi.ku.dk"/>
-    <jcentry Date="2026/11/26" Moderator="Aayush"      Email="aayush.arya@nbi.ku.dk"/>
-    <jcentry Date="2026/12/03" Moderator="Koki"        Email="koki.kakiichi@nbi.ku.dk"/>
-    <jcentry Date="2026/12/10" Moderator="William"     Email="william.baker@nbi.ku.dk"/>
-    <jcentry Date="2026/12/17" Moderator="Zuyi"        Email="zuyi.chen@nbi.ku.dk"/>
-    <jcentry Date="2027/01/14" Moderator="Gopi"        Email="g.patel@nbi.ku.dk"/>
-    <jcentry Date="2027/01/21" Moderator="Georgios"    Email="georgios.nikopoulos@nbi.ku.dk"/>
-    <jcentry Date="2027/01/28" Moderator="Conor"       Email="conor.mcpartland@nbi.ku.dk"/>
-    <jcentry Date="2027/02/04" Moderator="Pengpei"     Email="penzhu@space.dtu.dk"/>
-    <jcentry Date="2027/02/11" Moderator="Clara"       Email="clara.pollock@nbi.ku.dk"/>
-    <jcentry Date="2027/02/18" Moderator="Yi"          Email="yi.xu@nbi.ku.dk"/>
-    <jcentry Date="2027/02/25" Moderator="James"       Email="j.arcidiacono@nbi.ku.dk"/>
-    <jcentry Date="2027/03/04" Moderator="Alex"        Email="alex.cameron@nbi.ku.dk"/>
-    <jcentry Date="2027/03/11" Moderator="Daniele"     Email="daniele.malesani@nbi.ku.dk"/>
-    <jcentry Date="2027/03/18" Moderator="Zihao"       Email="zihao.li@nbi.ku.dk"/>
-    <jcentry Date="2027/04/01" Moderator="Joris"       Email="joris.witstok@nbi.ku.dk"/>
-    <jcentry Date="2027/04/08" Moderator="Charlie"     Email="charlie.lind-thomsen@nbi.ku.dk"/>
-    <jcentry Date="2027/04/15" Moderator="Michael"     Email="manderse@nbi.ku.dk"/>
+    <jcentry Date="2026/12/03" Moderator="William"     Email="william.baker@nbi.ku.dk"/>
+    <jcentry Date="2026/12/10" Moderator="Zuyi"        Email="zuyi.chen@nbi.ku.dk"/>
+    <jcentry Date="2026/12/17" Moderator="Aayush"      Email="aayush.arya@nbi.ku.dk"/>
+    <jcentry Date="2027/01/14" Moderator="Yi"          Email="yi.xu@nbi.ku.dk"/>
+    <jcentry Date="2027/01/21" Moderator="James"       Email="j.arcidiacono@nbi.ku.dk"/>
+    <jcentry Date="2027/01/28" Moderator="Gopi"        Email="g.patel@nbi.ku.dk"/>
+    <jcentry Date="2027/02/04" Moderator="Charlie"     Email="charlie.lind-thomsen@nbi.ku.dk"/>
+    <jcentry Date="2027/02/11" Moderator="Georgios"    Email="georgios.nikopoulos@nbi.ku.dk"/>
+    <jcentry Date="2027/02/18" Moderator="Conor"       Email="conor.mcpartland@nbi.ku.dk"/>
+    <jcentry Date="2027/02/25" Moderator="Pengpei"     Email="penzhu@space.dtu.dk"/>
+    <jcentry Date="2027/03/04" Moderator="Clara"       Email="clara.pollock@nbi.ku.dk"/>
+    <jcentry Date="2027/03/11" Moderator="Alex"        Email="alex.cameron@nbi.ku.dk"/>
+    <jcentry Date="2027/03/18" Moderator="Daniele"     Email="daniele.malesani@nbi.ku.dk"/>
+    <jcentry Date="2027/04/01" Moderator="Koki"        Email="koki.kakiichi@nbi.ku.dk"/>
+    <jcentry Date="2027/04/08" Moderator="Zihao"       Email="zihao.li@nbi.ku.dk"/>
+    <jcentry Date="2027/04/15" Moderator="Joris"       Email="joris.witstok@nbi.ku.dk"/>
+    <jcentry Date="2027/04/22" Moderator="Michael"     Email="manderse@nbi.ku.dk"/>
+    <jcentry Date="2027/04/29" Moderator="Ivan"        Email="ivan.nikolic@nbi.ku.dk"/>
+    <!-- 5/6 er Ascension Day :: 5/13 -->
 </root>                        
