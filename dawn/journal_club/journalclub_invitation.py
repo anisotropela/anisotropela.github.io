@@ -22,8 +22,8 @@ recipients = ["DAWN Journal Club <dawn_journalclub@nbi.ku.dk>"]   # <-- change t
 # Time phrasing logic
 # ------------------------------------------------------------
 
-JC_WEEKDAY = 1              # tirsdag (mandag = 0)
-JC_TIME = dt.time(14, 0)
+JC_WEEKDAY = 3              # tirsdag (mandag = 0)
+JC_TIME = dt.time(13, 0)
 WEEKDAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday",
                  "Friday", "Saturday", "Sunday"]
 

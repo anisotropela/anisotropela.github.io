@@ -1,5 +1,4 @@
 <root> <!-- Keyword `Moderator` must not contain spaces, until I fix the Python script -->
-    <jcentry Date="2026/12/03" Moderator="William"     Email="william.baker@nbi.ku.dk"/>
     <jcentry Date="2026/12/10" Moderator="Zuyi"        Email="zuyi.chen@nbi.ku.dk"/>
     <jcentry Date="2026/12/17" Moderator="Aayush"      Email="aayush.arya@nbi.ku.dk"/>
     <jcentry Date="2027/01/14" Moderator="Yi"          Email="yi.xu@nbi.ku.dk"/>
@@ -17,5 +16,6 @@
     <jcentry Date="2027/04/15" Moderator="Joris"       Email="joris.witstok@nbi.ku.dk"/>
     <jcentry Date="2027/04/22" Moderator="Michael"     Email="manderse@nbi.ku.dk"/>
     <jcentry Date="2027/04/29" Moderator="Ivan"        Email="ivan.nikolic@nbi.ku.dk"/>
-    <!-- 5/6 er Ascension Day :: 5/13 -->
+    <!-- 5/6: Ascension Day -->
+    <jcentry Date="2027/05/13" Moderator="William"     Email="william.baker@nbi.ku.dk"/>
 </root>                        
